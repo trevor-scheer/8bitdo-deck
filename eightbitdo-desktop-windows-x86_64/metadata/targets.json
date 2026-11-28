@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "adb8cf04240424b21e8de89060ea2136a9f7823f57232ae9465c6492a1df242f",
-   "sig": "5043a9aae073c5981760b502f74fbc2d660f1aaafabe326f688fb8e06e9dac32618d029f7e8a7719a6d50e2209df91139d45af79a7b1c038515eb7b50fd7d308"
+   "sig": "b72c46f6570b9caf9e3addfebb4d738bf5f97d839aa1e592a8bc22bcdc5d74615c04a75a5a20eb4aa67fac63267426bda75cfcf702fc5454a5c99df20a45dc07"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2026-12-27T17:30:01Z",
+  "expires": "2026-12-28T16:14:18Z",
   "spec_version": "1.0.31",
   "targets": {
    "eightbitdo-desktop-windows-x86_64-0.3.0a1.tar.gz": {
@@ -91,6 +91,6 @@
     "length": 21456237
    }
   },
-  "version": 11
+  "version": 12
  }
 }
