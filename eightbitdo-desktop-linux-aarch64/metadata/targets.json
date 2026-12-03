@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "adb8cf04240424b21e8de89060ea2136a9f7823f57232ae9465c6492a1df242f",
-   "sig": "5f9d45076296f007a4c5c6c396bc3518838213eff31767f1d39190afaf3e55416361d951d2c1ec4729a2169cb3a22e9444251bef7bd93b7837ae404e7e29fa07"
+   "sig": "e10501f67a74e341f3473bd4943bd04b581871fbc5f12b6664606bbfb7a50a18a3a4ae0174042b42ac7fc770da46448babeb403b37b5385358b6ea148027730b"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2027-01-01T04:36:08Z",
+  "expires": "2027-01-02T09:08:25Z",
   "spec_version": "1.0.31",
   "targets": {
    "eightbitdo-desktop-linux-aarch64-0.3.0a1.tar.gz": {
@@ -91,6 +91,6 @@
     "length": 107899734
    }
   },
-  "version": 15
+  "version": 16
  }
 }
