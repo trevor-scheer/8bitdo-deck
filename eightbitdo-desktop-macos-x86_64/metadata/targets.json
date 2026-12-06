@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "adb8cf04240424b21e8de89060ea2136a9f7823f57232ae9465c6492a1df242f",
-   "sig": "22eaa6b72b237dca875e143786977d8b1ede59a86ff4d251b8a13c9acc8faf8d23fde58c3297e29a7fde7758b1d7da72ecd3143bd1e13d99ca94799ede23520d"
+   "sig": "4d7cb3c4fd0f0d16d288ec552a04d639a3dbf9d133d22a70643ca30da805792c21899edba859dd09041f9885f3f06429d4cddb388239bcf99c96dd250a2ddd05"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2027-01-04T16:26:30Z",
+  "expires": "2027-01-05T16:26:12Z",
   "spec_version": "1.0.31",
   "targets": {
    "eightbitdo-desktop-macos-x86_64-0.3.0a1.tar.gz": {
@@ -91,6 +91,6 @@
     "length": 19853884
    }
   },
-  "version": 18
+  "version": 19
  }
 }
