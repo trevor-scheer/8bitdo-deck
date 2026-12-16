@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "adb8cf04240424b21e8de89060ea2136a9f7823f57232ae9465c6492a1df242f",
-   "sig": "2e21122737939da4b5e29ce95f1f7d0ccb707e879d15f8ee00a97ddf9d566f453ce6e6e69aa0d7260b001fc162f03ca8622a4e45805a6116df266e7186ba3209"
+   "sig": "8388ffda977fefb9ed98056cdec172c076cfcae6e9ef2218c517167c19e954568f18489a75c7346293b7a749c6d62008069caea4a405c6b6985934f6c2a11009"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2027-01-14T03:45:40Z",
+  "expires": "2027-01-15T02:58:49Z",
   "spec_version": "1.0.31",
   "targets": {
    "eightbitdo-cli-macos-aarch64-0.3.0a1.tar.gz": {
@@ -91,6 +91,6 @@
     "length": 16545154
    }
   },
-  "version": 27
+  "version": 28
  }
 }
