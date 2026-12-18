@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "adb8cf04240424b21e8de89060ea2136a9f7823f57232ae9465c6492a1df242f",
-   "sig": "a40f991adc8ca79883dbb2c15633216c94d23e3d0410457cc699d747556387e90b119e0fd5bf7605721f5e82bdb86d78dd0a85ed22852b62d655a44be1da3404"
+   "sig": "9ad96b44c18d42973935d038113a7ebf78094ffc998957bdde5c4b233301a519f03896406636cfa212e0ddb2c705025feee6370437575dda3d3bf288026abc0a"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2027-01-16T14:26:44Z",
+  "expires": "2027-01-17T13:58:30Z",
   "spec_version": "1.0.31",
   "targets": {
    "eightbitdo-cli-linux-aarch64-0.3.0a1.tar.gz": {
@@ -91,6 +91,6 @@
     "length": 27876525
    }
   },
-  "version": 30
+  "version": 31
  }
 }
