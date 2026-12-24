@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "adb8cf04240424b21e8de89060ea2136a9f7823f57232ae9465c6492a1df242f",
-   "sig": "0abe231a3afefd2ca33e84a7e95dde1b42783db0f4a38d6ab9ac0dd2108389fb6f9c6c1614da0d621f95c3682f91d5fb8d9b8b34bd78ca1af218e5b5e0e0e80b"
+   "sig": "a9d9c7ce23bb5abeb5327e45953c7468a2a3a93a1edf45d20ab6a8c81c719b30c86c7b562055833ba1f07ac58aeefeff6319f75e2a2a21f4d5b2058831a2c702"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2027-01-22T14:57:00Z",
+  "expires": "2027-01-23T14:53:46Z",
   "spec_version": "1.0.31",
   "targets": {
    "eightbitdo-cli-linux-x86_64-0.3.0a1.tar.gz": {
@@ -91,6 +91,6 @@
     "length": 29240919
    }
   },
-  "version": 36
+  "version": 37
  }
 }
